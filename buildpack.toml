@@ -20,48 +20,48 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-dist'
-version = '2.10.40'
+version = '2.10.41'
 
 [[order.group]]
 id = 'paketo-buildpacks/composer'
-version = '0.9.3'
+version = '0.9.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/composer-install'
-version = '0.3.45'
+version = '0.3.46'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/httpd'
-version = '1.2.0'
+version = '1.2.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-fpm'
-version = '0.2.80'
+version = '0.2.81'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-httpd'
-version = '0.3.76'
+version = '0.3.77'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-memcached-session-handler'
-version = '0.2.53'
+version = '0.2.54'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-redis-session-handler'
-version = '0.2.66'
+version = '0.2.67'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-start'
-version = '0.5.24'
+version = '0.5.25'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -86,48 +86,48 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/watchexec'
-version = '3.11.10'
+version = '3.11.11'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-dist'
-version = '2.10.40'
+version = '2.10.41'
 
 [[order.group]]
 id = 'paketo-buildpacks/composer'
-version = '0.9.3'
+version = '0.9.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/composer-install'
-version = '0.3.45'
+version = '0.3.46'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/nginx'
-version = '1.4.0'
+version = '1.4.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-fpm'
-version = '0.2.80'
+version = '0.2.81'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-nginx'
-version = '0.3.55'
+version = '0.3.56'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-memcached-session-handler'
-version = '0.2.53'
+version = '0.2.54'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-redis-session-handler'
-version = '0.2.66'
+version = '0.2.67'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-start'
-version = '0.5.24'
+version = '0.5.25'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -147,30 +147,30 @@ optional = true
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/php-dist'
-version = '2.10.40'
+version = '2.10.41'
 
 [[order.group]]
 id = 'paketo-buildpacks/composer'
-version = '0.9.3'
+version = '0.9.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/composer-install'
-version = '0.3.45'
+version = '0.3.46'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-builtin-server'
-version = '0.4.64'
+version = '0.4.65'
 
 [[order.group]]
 id = 'paketo-buildpacks/php-memcached-session-handler'
-version = '0.2.53'
+version = '0.2.54'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/php-redis-session-handler'
-version = '0.2.66'
+version = '0.2.67'
 optional = true
 
 [[order.group]]
