@@ -2,40 +2,40 @@
 uri = 'build/buildpack.tgz'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/httpd:1.2.2'
+uri = 'docker://docker.io/paketobuildpacks/httpd:1.2.3'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/nginx:1.5.0'
+uri = 'docker://docker.io/paketobuildpacks/nginx:1.5.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/composer:0.9.5'
+uri = 'docker://docker.io/paketobuildpacks/composer:0.9.6'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/composer-install:0.3.47'
+uri = 'docker://docker.io/paketobuildpacks/composer-install:0.3.48'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-dist:2.11.0'
+uri = 'docker://docker.io/paketobuildpacks/php-dist:2.11.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-httpd:0.3.78'
+uri = 'docker://docker.io/paketobuildpacks/php-httpd:0.3.79'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-nginx:0.3.57'
+uri = 'docker://docker.io/paketobuildpacks/php-nginx:0.3.58'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-builtin-server:0.4.66'
+uri = 'docker://docker.io/paketobuildpacks/php-builtin-server:0.4.67'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-fpm:0.2.82'
+uri = 'docker://docker.io/paketobuildpacks/php-fpm:0.2.83'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-start:0.5.26'
+uri = 'docker://docker.io/paketobuildpacks/php-start:0.5.27'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-redis-session-handler:0.2.68'
+uri = 'docker://docker.io/paketobuildpacks/php-redis-session-handler:0.2.69'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/php-memcached-session-handler:0.2.55'
+uri = 'docker://docker.io/paketobuildpacks/php-memcached-session-handler:0.2.56'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -50,7 +50,7 @@ uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 uri = 'docker://docker.io/paketobuildpacks/ca-certificates:3.14.8'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/watchexec:3.12.0'
+uri = 'docker://docker.io/paketobuildpacks/watchexec:3.12.1'
 
 [[targets]]
 os = 'linux'
